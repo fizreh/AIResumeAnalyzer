@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|c:\\users\\farhan\\documents\\faiza\\projects\\ai_resume_analyzer\\resumeanalyzerbackend\\controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|solutionrelative:controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|c:\\users\\farhan\\documents\\faiza\\projects\\ai_resume_analyzer\\resumeanalyzerbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|c:\\users\\farhan\\documents\\faiza\\projects\\ai_resume_analyzer\\resumeanalyzerbackend\\resumeanalyzerbackend.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|solutionrelative:resumeanalyzerbackend.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|c:\\users\\farhan\\documents\\faiza\\projects\\ai_resume_analyzer\\resumeanalyzerbackend\\services\\resumeparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|solutionrelative:services\\resumeparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|c:\\users\\farhan\\documents\\faiza\\projects\\ai_resume_analyzer\\resumeanalyzerbackend\\services\\aianalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24A3278-B95D-466D-A3B2-DC76A58F2CAC}|ResumeAnalyzerBackend.csproj|solutionrelative:services\\aianalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResumeAnalyzerBackend",
+              "DocumentMoniker": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\ResumeAnalyzerBackend.csproj",
+              "RelativeDocumentMoniker": "ResumeAnalyzerBackend.csproj",
+              "ToolTip": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\ResumeAnalyzerBackend.csproj",
+              "RelativeToolTip": "ResumeAnalyzerBackend.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-02T09:39:28.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:52:10.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResumeController.cs",
+              "DocumentMoniker": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Controllers\\ResumeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResumeController.cs",
+              "ToolTip": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Controllers\\ResumeController.cs",
+              "RelativeToolTip": "Controllers\\ResumeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:44:16.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResumeParserService.cs",
+              "DocumentMoniker": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Services\\ResumeParserService.cs",
+              "RelativeDocumentMoniker": "Services\\ResumeParserService.cs",
+              "ToolTip": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Services\\ResumeParserService.cs",
+              "RelativeToolTip": "Services\\ResumeParserService.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAnwCUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:28:44.029Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AIAnalyzerService.cs",
+              "DocumentMoniker": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Services\\AIAnalyzerService.cs",
+              "RelativeDocumentMoniker": "Services\\AIAnalyzerService.cs",
+              "ToolTip": "C:\\Users\\Farhan\\Documents\\Faiza\\Projects\\AI_Resume_Analyzer\\ResumeAnalyzerBackend\\Services\\AIAnalyzerService.cs",
+              "RelativeToolTip": "Services\\AIAnalyzerService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:31:06.249Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

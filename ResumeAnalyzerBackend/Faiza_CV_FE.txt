@@ -1,0 +1,77 @@
+Faiza Siddiqi
+Phaeza31@gmail.com | +49 157 3649 6483 | Munich, Germany
+github.com/fizreh | linkedin.com/in/fizreh
+SUMMARY	
+Experienced software developer with over 2 years of full-stack development, specializing in Angular, React, and modern cloud technologies. Proven ability to build scalable web applications and RESTful APIs, with hands-on experience in Docker, Jenkins, and microservices architecture.Adept at working in agile, cross-functional teams, driving continuous improvement in the development process, and delivering high-quality solutions. Strong advocate of test-driven development and best practices. Fluent in English and intermediate German proficiency. Passionate about leveraging cutting-edge technology to revolutionize digital health services. 
+TECHNICAL SKILLS	
+Proficient: Angular, React, Docker, Jenkins, REST APIs, JavaScript, TypeScript, SQL/NoSQL Databases, Git/GitHub, Scrum
+
+Intermediate: C#, .NET, Spring Boot, Java (Eclipse), CI/CD Pipelines, PostgreSQL, Unit Testing, Bash, Powershell
+
+Soft Skills: Problem-solving and Critical thinking, Self-motivation and Initiative, Teamwork and Interpersonal skills, Continuous Learning and Improvement, Adaptability and Flexibility
+
+WORK EXPERIENCE	
+ Junior Analyst Developer | FNZ Group  | Munich, Germany	
+Sep 22 – July 24
+* Developed and supported features for multiple applications at FNZ using C#, Asp.Net, SQL, and React.
+* Integrated globalization and localization features into ASP.NET Core application to cater to a diverse user base spanning multiple languages and regions.
+* Created REST controllers for microservices architecture, optimizing backend communication.
+* Created and managed unit tests for applications.
+* Proficient in diagnosing/analyzing/debugging and resolving issues within intricate systems in a given amount of time. 
+* Collaborated closely with cross-functional teams to deliver scalable software solutions.
+* Actively participated in code reviews, provided constructive feedback, and implemented best practices to maintain code quality and scalability.
+* Preserved comprehensive documentation using Confluence and managed bug tracking and workflow processes through JIRA.
+
+Working Student Full-Stack Developer | BMW AG  | Munich, Germany	
+May 21 – June 22
+* Developed cloud-native web applications with Docker, Angular, and Express.
+* Utilized Jenkins pipelines for CI/CD, enabling automated deployments.
+* Managed PostgreSQL databases and integrated microservices architecture with frontend frameworks.
+* Collaborated in Scrum teams, focusing on continuously improving features and functionality.
+
+Working Student Web Developer | Jatosha GmbH | Munich, Germany	
+Dec 20 – April 21
+* Built responsive user interfaces using JavaScript, Angular, and .NET services.
+* Worked with REST APIs to enhance application interactivity and user engagement.
+* Leveraged Bitbucket and Jira for effective project management and collaboration.
+
+Software Engineering Intern | Digital Public School | Munich, Germany		
+Sep 20 – Nov 20 
+* Designed and developed React web applications integrated with Firebase.
+* Used Google Cloud and GitHub for continuous integration, deployment, and version control.
+* Followed agile methodology, actively participating in sprint meetings and planning.
+
+Analyst Software Engineer | Trg Tech (IBEX Global) | Munich, Germany		
+Mar 08  – Mar 10 
+* Implemented and supported web applications using ASP.NET and C#.
+* Created Windows Services for Reporting and Scheduling in C#, automating key processes.
+* Designed and developed a CRM system for automotive clients, enhancing client service efficiency.
+* Participated in workshops and certifications to continually update technical skills.
+
+
+
+SMALL PERSONAL TECHNICAL PROJECTS	
+Expense Tracker App (expense-tracker-app-Faiza.surge.sh/)	
+* Built with React to track expenses, showcasing state management and API integration skills.
+Corona Tracker App (corona-tracker-app-Faiza.surge.sh/)	
+*    Created a React app using Material UI to display COVID-19 statistics with real-time data.
+Quiz App (react-Quiz-app-Faiza.surge.sh)	
+*    Developed an online quiz application using Typescript and deployed it on Surge, demonstrating proficiency in React.
+
+EDUCATION	
+BFZ | Munich, Germany	
+B2 Beruf Sprachkurs |  Sept 2024 – Now
+
+TUM | Munich, Germany 	
+Master of Science in Informatics (GPA: 2.00) (incomplete) | 2016 – 2021
+Initiativ Gruppe | Munich, Germany	
+Integration Course (B1 Level) with childcare | July 13 – April 15
+Sir Syed University of Engg & Tech | Karachi, Pakistan	
+Bachelor of Science in Computer Engineering (final GPA: 3.28, best: 4.0) | Jan 04 – Mar 08
+
+PERSONAL INFORMATION	
+* Languages: German (Intermediate), English (Proficient), Urdu (Mother Tongue)
+* D.O.B: 06-03-1986
+* Nationality: German
+* Hobbies: Playing Badminton, Exploring global cuisines, and discovering diverse flavors worldwide.
+
